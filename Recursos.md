@@ -1,0 +1,2 @@
+- https://discourse.julialang.org/t/intensive-julia-workshop-zero2hero/35461
+    - https://github.com/Datseris/Zero2Hero-JuliaWorkshop
